@@ -7,6 +7,9 @@ from content4 import PAGES4
 
 PAGES = PAGES1 + PAGES2 + PAGES3 + PAGES4
 
+from mail_vpn import add_mail_vpn  # noqa: E402
+PAGES = add_mail_vpn(PAGES)
+
 from linker import link_page  # noqa: E402
 for _p in PAGES:
     _p["body"], _n = link_page(_p["path"], _p["body"])
