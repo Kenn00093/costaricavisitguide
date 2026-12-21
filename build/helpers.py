@@ -35,7 +35,7 @@ def cars():
 
 def insure():
     return (f'<p class="book">For travel medical cover, compare <a href="{SAFETYWING}" {{AFF}}>SafetyWing</a> with your own provider. '
-            'Check that it covers adventure activities such as ziplining and rafting if you plan to do them.</p>')
+            'Check the activity list first: its Nomad Insurance Essential plan excludes white-water rafting. See <a href="/plan/travel-insurance/">more options</a>.</p>')
 
 # Official and reference sources used across pages
 SRC_SINAC = ("SINAC: Official national park ticket portal", "https://serviciosenlinea.sinac.go.cr/")

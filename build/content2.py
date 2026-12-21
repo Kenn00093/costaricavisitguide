@@ -1,4 +1,5 @@
 """Costa Rica Visit Guide: Plan your trip, batch 2 (10 pages)."""
+from insurance import insurance_table
 from helpers import (CHECKED, tours, stay, cars, insure, wiki, SRC_SINAC, SRC_ICT_ENTRY, SRC_GC, SRC_UK, SRC_US,
                      SRC_PARKS_2026, SRC_PARK_TICKETS, SRC_DRIVING, SRC_EXIT_TAX, SRC_FX, SRC_COSTS, SRC_IMN, SRC_ICT, SRC_LIR, SRC_SJO)
 
@@ -116,8 +117,13 @@ PAGES2 = [
 <li><strong>Theft of belongings</strong>, including from vehicles; many policies require a police report (<em>denuncia</em>) from the OIJ, the judicial police.</li>
 <li><strong>Rental car damage:</strong> usually covered by the rental company's own insurance or your credit card, not travel insurance. See <a href="/plan/car-rental/">car rental</a>.</li>
 </ul>
-""" + insure(),
-"sources": [SRC_GC, SRC_US, SRC_UK],
+
+<h2 id="options">Insurance options compared</h2>
+<p>The first two are for trips. The last two are for people moving to Costa Rica or staying long term.</p>
+""" + insurance_table("moving to Costa Rica") + """
+<p>Going white-water rafting? SafetyWing's Nomad Insurance Essential plan excludes it, even with the adventure sports add-on, so choose a policy that names rafting. Read the full wording of any policy before you buy.</p>
+""",
+"sources": [SRC_GC, SRC_US, SRC_UK, ("SafetyWing: Nomad Insurance policy wording", "https://safetywing.com/nomad-insurance/policy")],
 "related": ["/plan/is-costa-rica-safe/", "/things-to-do/ziplining/", "/things-to-do/white-water-rafting/"],
 "faq": [
 ("Is travel insurance mandatory for Costa Rica?", "No, not for tourists. It's still strongly recommended because private medical care is expensive and many popular activities carry injury risk."),
