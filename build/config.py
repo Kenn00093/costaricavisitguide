@@ -6,7 +6,7 @@ SITE_TAGLINE = "A practical, up-to-date travel guide to Costa Rica"
 LANG = "en-CA"
 
 # While False, every page is noindex. Flip to True once Ken approves the design (then submit the sitemap).
-SITE_LIVE = False
+SITE_LIVE = True
 
 NAV = [
     ("/plan/", "Plan your trip"),
