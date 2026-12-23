@@ -108,7 +108,7 @@ def layout(*, path, title, description, body, current="", schema=None, og_type="
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{description}">
 <meta property="og:url" content="{url}">
-<meta property="og:image" content="{og_image or SITE_URL + '/assets/logo-512.png'}">
+<meta property="og:image" content="{og_image or SITE_URL + '/assets/og-image.png'}">
 <meta name="theme-color" content="#15523A">
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
@@ -124,8 +124,7 @@ def layout(*, path, title, description, body, current="", schema=None, og_type="
 <header class="site-header">
   <div class="wrap header-inner">
     <a class="brand" href="/" aria-label="{SITE_NAME} home">
-      <img src="/assets/logo-mark.svg" width="44" height="44" alt="">
-      <span class="brand-word"><b>Costa Rica</b><span>Visit Guide</span></span>
+      <picture><source srcset="/assets/logo-dark.svg" media="(prefers-color-scheme: dark)"><img src="/assets/logo.svg" width="195" height="48" alt="{SITE_NAME}"></picture>
     </a>
     <nav aria-label="Main">
       <ul class="nav">

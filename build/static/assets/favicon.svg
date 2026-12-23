@@ -1,13 +1,5 @@
-<svg role="img" aria-label="Costa Rica Visit Guide" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
-<defs><clipPath id="c"><circle cx="50" cy="50" r="44"/></clipPath>
-<linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F6D37A"/><stop offset="1" stop-color="#EE8A3C"/></linearGradient></defs>
-<circle cx="50" cy="50" r="49" fill="#15523A"/>
-<g clip-path="url(#c)"><rect width="100" height="100" fill="url(#s)"/>
-<circle cx="62" cy="40" r="10" fill="#FCEBC0"/>
-<path d="M14 74 L40 34 L46 40 L52 33 L80 74Z" fill="#3B4A3F"/>
-<path d="M40 34 L46 40 L52 33 L48 30 L44 31Z" fill="#7A3B2A"/>
-<path d="M44 28 q2 -6 0 -12 M48 27 q3 -5 1 -10" stroke="#F8F6F1" stroke-width="2" fill="none" opacity=".8"/>
-<path d="M0 70 C20 62 35 78 55 70 C72 63 85 74 100 68 V100 H0Z" fill="#1E7A4F"/>
-<path d="M0 82 C25 76 45 88 70 80 C82 77 92 82 100 80 V100 H0Z" fill="#0E3B2A"/></g>
-<circle cx="50" cy="50" r="44" fill="none" stroke="#F8F6F1" stroke-width="2.5"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512.0 512.0" width="512" height="512" role="img" aria-label="Costa Rica Visit Guide"><g transform="translate(-27.72 -27.35) scale(1.4758)"><circle cx="193" cy="79" r="57" fill="#F2A93B"/>
+<path fill="#C2462E" d="M174 113H212Q217 113 220 118C243 154 272 180 306 199L290 240L205 362L188 300L95 230L86 192C120 171 146 146 166 118Q169 113 174 113Z"/>
+<path fill="#15523A" d="M34 135C56 139 76 148 93 163L86 192L106 179L99 211Q99 217 104 213L133 185C168 213 184 250 188 297C194 256 211 224 240 200L267 230Q271 233 271 227V185L306 199L295 170C312 158 330 150 349 147C356 175 359 187 357 197A165 165 0 0 1 27 197C27 175 30 155 34 135Z"/>
+<path fill="#1E8553" d="M28.5 219C61 215 92 224 118 247L109 279Q109 286 114 282L147 249C184 276 203 316 205 362H192A165 165 0 0 1 28.5 219Z"/>
+<path fill="#1E8553" d="M357 199C338 206 321 217 304 233L306 270Q306 276 301 273L276 243C231 265 207 312 205 361.5A165 165 0 0 0 357 199Z"/></g></svg>
