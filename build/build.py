@@ -77,13 +77,16 @@ def card_img(path):
     return (f'<img src="{i["card"]}" width="500" height="{round(500 * i["h"] / i["w"])}" alt="" loading="lazy" decoding="async">') if i else ""
 
 
+HERO_POS = {'/plan/': '50% 22%', '/destinations/': '50% 8%', '/things-to-do/': '50% 22%', '/where-to-stay/': '50% 55%'}  # keeps the subject in frame on wide screens
+
+
 def photo_hero(path, kicker, h1, lead="", extra="", cls=""):
     i = IMAGES[path]
     lic = f'<a href="{LIC_URL[i["license"]]}" rel="license noopener" target="_blank">{i["license"]}</a>' if i["license"] in LIC_URL else i["license"]
     lead_html = f'<p class="lead">{lead}</p>' if lead else ""
     return f"""
 <section class="hero hero-photo {cls}">
-  <img src="{i["src"]}" srcset="{i["src"]} 1280w, {i["big"]} 1920w" sizes="100vw" width="{i["w"]}" height="{i["h"]}" alt="{html.escape(i["alt"])}" fetchpriority="high" decoding="async">
+  <img src="{i["src"]}" srcset="{i["src"]} 1280w, {i["big"]} 1920w" sizes="100vw" width="{i["w"]}" height="{i["h"]}" alt="{html.escape(i["alt"])}" style="object-position:{HERO_POS.get(path, '50% 50%')}" fetchpriority="high" decoding="async">
   <div class="wrap hero-inner">
     <p class="kicker">{kicker}</p>
     <h1>{h1}</h1>
@@ -294,7 +297,7 @@ def home_page():
             f'<span class="card-title">{p["h1"]}</span><span class="card-text">{p["description"]}</span></a></li>'
             for p in items[:6])
         groups.append(f'<section class="band" data-sec="{seg}" aria-labelledby="g-{seg}"><div class="wrap"><h2 id="g-{seg}">{label}</h2>'
-                      f'<ul class="cards">{cards}</ul><p class="all"><a href="{hub}">All {label.lower()} guides &rarr;</a></p></div></section>')
+                      f'<ul class="cards">{cards}</ul><p class="all"><a href="{hub}">See everything in {label} &rarr;</a></p></div></section>')
     body = f"""
 {photo_hero("/", 'Costa Rica travel guide', 'Costa Rica, planned properly', 'Arenal and La Fortuna, the Monteverde cloud forest, Manuel Antonio, the Guanacaste beaches, the Caribbean coast and the wild Osa Peninsula. Park tickets, driving rules, prices and seasons are checked against official sources and dated, so you can plan with confidence.', '')}
 <section class="wrap answer" aria-labelledby="quick-title">
